@@ -4,6 +4,7 @@ import 'package:scrapy/screens/profile.dart';
 import 'package:scrapy/screens/reels.dart';
 import 'package:scrapy/screens/search.dart';
 import 'package:scrapy/widgets/uihelper.dart';
+import 'Message.dart';
 class BottomNav extends StatefulWidget {
   const BottomNav({super.key});
 
@@ -15,9 +16,12 @@ class _BottomNavState extends State<BottomNav> {
   int _selectedIndex = 0;
   final List<Widget> _pages = [
  HomeScreen(),
+ Reels(),
+ Message(),
   Search(),
   Profile(),
-  Reels(),
+  
+  
 ];
   void _onItemTapped(int index) {
     setState(() {

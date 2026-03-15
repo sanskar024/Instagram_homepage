@@ -284,7 +284,7 @@ packages:
     source: hosted
     version: "2.3.0"
   pinch_zoom_release_unzoom:
-    dependency: "direct dev"
+    dependency: "direct main"
     description:
       name: pinch_zoom_release_unzoom
       sha256: "77ae7a6844923211cb7dca9f86e3b6333e0d75d0c44cb2d908d893725954d8cf"

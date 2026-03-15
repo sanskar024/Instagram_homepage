@@ -28,39 +28,13 @@ class MyApp extends StatelessWidget {
   }
 }
 
-class MyHomePage extends StatefulWidget {
+class MyHomePage extends StatelessWidget {
   const MyHomePage({super.key});
 
   @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-class _MyHomePageState extends State<MyHomePage> {
-  @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        toolbarHeight: 88,
-        backgroundColor: const Color(0xFF121212),
-        automaticallyImplyLeading: false,
-        title: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            const Icon(Icons.add, size: 30),
-
-            Image.asset(
-              'assets/image/logo.png',
-              height: 35,
-            ),
-
-            Image.asset(
-              'assets/image/Tab 4.png',
-              height: 40,
-            ),
-          ],
-        ),
-      ),
-      body: const BottomNav(),
+    return const Scaffold(
+      body: BottomNav(),
     );
   }
 }
